@@ -1,7 +1,5 @@
 # Tackling Causality: Estimating Frame-Level Defensive Impact with Multi-Agent Transformers
 
-**Paper ID 95 | Football Track**
-
 ## Overview
 
 This research introduces a causal inference framework for evaluating defensive performance in American football that addresses fundamental limitations in existing metrics. By explicitly modeling violations of the Stable Unit Treatment Value Assumption (SUTVA), we provide the first interference-aware, transformer-based approach to quantifying individual defensive contributions.
